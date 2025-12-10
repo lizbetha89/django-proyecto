@@ -1,0 +1,26 @@
+{
+  "editor.wordWrap": "on",
+  "MicroPython.executeButton": [
+    {
+      "text": "▶",
+      "tooltip": "Run",
+      "alignment": "left",
+      "command": "extension.executeFile",
+      "priority": 3.5
+    }
+  ],
+  "MicroPython.syncButton": [
+    {
+      "text": "$(sync)",
+      "tooltip": "sync",
+      "alignment": "left",
+      "command": "extension.execute",
+      "priority": 4
+    }
+  ],
+  "workbench.secondarySideBar.defaultVisibility": "visible",
+  "workbench.editor.restoreViewState": true,
+  "git.ignoreLimitWarning": true,
+  "terminal.integrated.allowMnemonics": false,
+  "terminal.integrated.accessibleViewPreserveCursorPosition": true
+}
